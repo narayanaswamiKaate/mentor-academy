@@ -1,0 +1,1577 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - MCS Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <!-- FontAwesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <style>
+      /* =========================================
+         1. CORE VARIABLES & RESET
+         ========================================= */
+      :root {
+        /* Header Colors */
+        --header-orange: #e6a734;
+        --header-blue: #1565c0;
+
+        /* Theme Colors */
+        --primary: #4f46e5;
+        --primary-dark: #4338ca;
+        --secondary: #ec4899;
+        --accent: #f59e0b;
+        --dark: #0f172a;
+        --text-body: #475569;
+        --light-bg: #f8fafc;
+        --white: #ffffff;
+
+        --container: 1280px;
+        --transition: all 0.3s ease;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background-color: #f0f4f8;
+        color: var(--dark);
+        line-height: 1.6;
+        overflow-x: hidden;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5 {
+        font-family: "Outfit", sans-serif;
+        font-weight: 700;
+        line-height: 1.2;
+        color: var(--dark);
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+        transition: var(--transition);
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      ul {
+        list-style: none;
+      }
+
+      .container {
+        max-width: var(--container);
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* Main Content Placeholder */
+      main {
+        flex: 1;
+        padding-top: 140px;
+        min-height: 400px;
+        color: var(--text-body);
+        font-size: 1.2rem;
+        /* Reset display flex from source if needed, but flex column is on body */
+        display: block;
+      }
+
+      /* =========================================
+         2. HEADER STYLES
+         ========================================= */
+      .site-header {
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        background: transparent;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        /* Stack main header and ticker */
+      }
+
+      /* Main Blue Header */
+      .main-header {
+        background-color: var(--header-blue);
+        height: 80px;
+        position: relative;
+        display: flex;
+        order: 1;
+        /* Main header on top */
+        z-index: 2;
+      }
+
+      .main-header-inner {
+        width: 100%;
+        max-width: var(--container);
+        margin: 0 auto;
+        display: flex;
+        height: 100%;
+        padding: 0 24px;
+        justify-content: space-between;
+      }
+
+      /* --- SCROLLING TICKER BAR --- */
+      .info-ticker {
+        background-color: var(--header-orange);
+        color: white;
+        font-size: 14px;
+        padding: 10px 0;
+        font-weight: 500;
+        overflow: hidden;
+        white-space: nowrap;
+        order: 2;
+        /* Ticker below header */
+        position: relative;
+        z-index: 1;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .ticker-track {
+        display: flex;
+        gap: 50px;
+        width: max-content;
+        animation: tickerScroll 25s linear infinite;
+      }
+
+      /* Pause on hover if desired */
+      .info-ticker:hover .ticker-track {
+        animation-play-state: paused;
+      }
+
+      .ticker-group {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+      }
+
+      .ticker-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .ticker-item i {
+        font-size: 14px;
+        opacity: 0.9;
+      }
+
+      .ticker-socials {
+        display: flex;
+        gap: 15px;
+        margin-left: 20px;
+        padding-left: 20px;
+        border-left: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      .ticker-socials a:hover {
+        opacity: 0.7;
+      }
+
+      @keyframes tickerScroll {
+        0% {
+          transform: translateX(0);
+        }
+
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      /* ----------------------------------------------- */
+
+      /* Logo Area (White Slant) */
+      .logo-wrapper {
+        background: white;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        padding-right: 60px;
+        padding-left: 0;
+        position: relative;
+        z-index: 2;
+        clip-path: polygon(0 0, 100% 0, 85% 100%, 0% 100%);
+        width: 350px;
+      }
+
+      /* Logo */
+      .logo {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        line-height: 1;
+        text-decoration: none;
+      }
+
+      /* Logo Image CSS */
+      .logo-img {
+        height: 65px;
+        /* Scaled to fit nicely in 80px header */
+        width: auto;
+        display: block;
+        border-radius: 12px;
+        padding-left: 0;
+        object-fit: contain;
+      }
+
+      .logo-text-group {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .logo-main {
+        font-family: "Outfit", sans-serif;
+        font-weight: 800;
+        font-size: 26px;
+        color: var(--header-blue);
+        text-transform: uppercase;
+        line-height: 0.9;
+        letter-spacing: 0.5px;
+      }
+
+      .logo-sub {
+        font-family: "Outfit", sans-serif;
+        font-size: 14px;
+        color: var(--header-orange);
+        text-transform: uppercase;
+        font-weight: 700;
+        letter-spacing: 2px;
+        margin-top: 2px;
+      }
+
+      /* Navigation Area */
+      .nav-wrapper {
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 30px;
+      }
+
+      .nav-menu {
+        display: flex;
+        align-items: center;
+        gap: 0;
+        height: 100%;
+      }
+
+      .nav-item {
+        position: relative;
+        height: 100%;
+        display: flex;
+        align-items: center;
+      }
+
+      .nav-link {
+        color: white;
+        font-weight: 600;
+        font-size: 15px;
+        padding: 0 18px;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        transition: 0.3s;
+      }
+
+      .nav-link i {
+        font-size: 12px;
+        opacity: 0.8;
+      }
+
+      .nav-link:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+
+      /* Desktop Dropdown Menu */
+      .dropdown-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: white;
+        min-width: 240px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        border-top: 3px solid var(--header-orange);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(20px);
+        transition: all 0.3s ease;
+        z-index: 100;
+      }
+
+      .nav-item:hover .dropdown-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .dropdown-item {
+        display: block;
+        padding: 12px 20px;
+        color: var(--dark);
+        font-size: 14px;
+        font-weight: 500;
+        border-bottom: 1px solid #f1f5f9;
+        transition: 0.2s;
+      }
+
+      .dropdown-item:last-child {
+        border-bottom: none;
+      }
+
+      .dropdown-item:hover {
+        background-color: #fff8f3;
+        color: var(--header-orange);
+        padding-left: 25px;
+      }
+
+      .search-btn {
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+        margin-left: 20px;
+        padding: 10px;
+      }
+
+      .hamburger {
+        display: none;
+        color: white;
+        font-size: 24px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        margin-left: 20px;
+      }
+
+      /* =========================================
+         3. FOOTER (New Animated Glass Background)
+         ========================================= */
+      .main-footer {
+        position: relative;
+        background: transparent;
+        color: #e3f2fd;
+        overflow: hidden;
+        margin-top: auto;
+      }
+
+      .footer-bg-animation {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url("https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1920&auto=format&fit=crop")
+          no-repeat center center;
+        background-size: cover;
+        z-index: -2;
+        animation: footerBreath 25s infinite alternate ease-in-out;
+      }
+
+      .footer-glass-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(21, 101, 192, 0.75);
+        backdrop-filter: blur(4px);
+        -webkit-backdrop-filter: blur(4px);
+        z-index: -1;
+      }
+
+      @keyframes footerBreath {
+        0% {
+          transform: scale(1);
+        }
+
+        100% {
+          transform: scale(1.15);
+        }
+      }
+
+      .footer-top-strip {
+        height: 6px;
+        background: var(--header-orange);
+        width: 100%;
+        position: relative;
+        z-index: 2;
+      }
+
+      .main-footer .container {
+        padding-top: 80px;
+        padding-bottom: 30px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+        gap: 40px;
+        margin-bottom: 60px;
+      }
+
+      .footer-logo-container {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 20px;
+        text-decoration: none;
+      }
+
+      .footer-logo-img {
+        height: 60px;
+        width: auto;
+        border-radius: 12px;
+        display: block;
+      }
+
+      .footer-logo-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        line-height: 1;
+      }
+
+      .footer-main-text {
+        font-family: "Outfit", sans-serif;
+        font-weight: 800;
+        font-size: 24px;
+        color: white;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .footer-sub-text {
+        font-family: "Outfit", sans-serif;
+        font-size: 14px;
+        color: var(--header-orange);
+        text-transform: uppercase;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        margin-top: 2px;
+      }
+
+      .footer-col p {
+        font-size: 15px;
+        line-height: 1.6;
+        opacity: 0.9;
+        margin-bottom: 25px;
+        color: white;
+      }
+
+      .footer-socials {
+        display: flex;
+        gap: 15px;
+      }
+
+      .f-social-icon {
+        width: 36px;
+        height: 36px;
+        background: rgba(255, 255, 255, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        color: white;
+        transition: 0.3s;
+      }
+
+      .f-social-icon:hover {
+        background: var(--header-orange);
+        transform: translateY(-3px);
+      }
+
+      .footer-heading {
+        color: white;
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 25px;
+        position: relative;
+        padding-bottom: 10px;
+      }
+
+      .footer-heading::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 40px;
+        height: 3px;
+        background: var(--header-orange);
+      }
+
+      .footer-links li {
+        margin-bottom: 12px;
+      }
+
+      .footer-links a {
+        color: #e3f2fd;
+        font-size: 15px;
+        transition: 0.3s;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .footer-links a:hover {
+        color: var(--header-orange);
+        padding-left: 5px;
+      }
+
+      .footer-links a::before {
+        content: "\f105";
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        font-size: 12px;
+        color: var(--header-orange);
+      }
+
+      .contact-list li {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 20px;
+        align-items: flex-start;
+      }
+
+      .contact-list i {
+        color: var(--header-orange);
+        font-size: 18px;
+        margin-top: 4px;
+      }
+
+      .contact-list span {
+        font-size: 15px;
+        color: #e3f2fd;
+      }
+
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        padding-top: 30px;
+        text-align: center;
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      /* Responsive */
+      @media (max-width: 992px) {
+        .logo-wrapper {
+          width: 250px;
+          padding-right: 40px;
+        }
+
+        .nav-link {
+          font-size: 13px;
+          padding: 0 10px;
+        }
+
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 30px;
+        }
+
+        .top-bar {
+          display: none;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .main-header {
+          height: 60px;
+          background: var(--white);
+        }
+
+        .main-header-inner {
+          padding: 0 15px;
+        }
+
+        .logo-wrapper {
+          width: 100%;
+          clip-path: none;
+          background: transparent;
+          padding-right: 0;
+        }
+
+        /* Mobile Logo Adjustments */
+        .logo-img {
+          height: 45px;
+        }
+
+        .logo-main {
+          font-size: 20px;
+        }
+
+        .logo-sub {
+          font-size: 11px;
+        }
+
+        .nav-wrapper {
+          display: none;
+        }
+
+        .hamburger {
+          display: block;
+          color: var(--header-blue);
+        }
+
+        /* FOOTER ADJUSTMENTS FOR MOBILE */
+        .footer-grid {
+          grid-template-columns: 1fr;
+          /* Stack columns */
+          gap: 30px;
+        }
+
+        /* Hide the 'Get in Touch' column specifically on mobile */
+        /* This targets the 4th column in the grid */
+        .footer-col:nth-child(4) {
+          display: none;
+        }
+
+        /* Center footer content on mobile for cleaner look */
+        .footer-col {
+          text-align: center;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+
+        /* Adjust alignment for logo and text */
+        .footer-logo-container {
+          justify-content: center;
+        }
+
+        .footer-heading::after {
+          left: 50%;
+          transform: translateX(-50%);
+        }
+
+        .footer-socials {
+          justify-content: center;
+        }
+
+        .footer-links a {
+          justify-content: center;
+        }
+
+        /* Make sure ticker is visible and sized correctly on mobile */
+        .info-ticker {
+          display: block;
+          padding: 8px 0;
+        }
+
+        /* Slightly reduce main content padding on mobile if needed */
+        main {
+          padding-top: 110px;
+        }
+      }
+
+      /* Mobile Menu */
+      .mobile-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: white;
+        z-index: 1001;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        transform: translateY(-100%);
+        transition: 0.5s ease-in-out;
+        overflow-y: auto;
+        /* Enable scroll if menu is tall */
+      }
+
+      .mobile-menu.active {
+        transform: translateY(0);
+      }
+
+      .m-link {
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--dark);
+        cursor: pointer;
+        display: block;
+        text-decoration: none;
+      }
+
+      .close-menu {
+        position: absolute;
+        top: 30px;
+        right: 30px;
+        font-size: 30px;
+        cursor: pointer;
+      }
+
+      /* --- MOBILE DROPDOWN STYLES --- */
+      .m-dropdown-wrapper {
+        text-align: center;
+        width: 100%;
+        max-width: 300px;
+      }
+
+      .m-dropdown-trigger {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        cursor: pointer;
+      }
+
+      .m-dropdown-trigger i {
+        font-size: 18px;
+        transition: transform 0.3s ease;
+      }
+
+      .m-dropdown-trigger.active i {
+        transform: rotate(180deg);
+        color: var(--header-orange);
+      }
+
+      /* Hidden by default */
+      .m-dropdown-list {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+        background: #f8fafc;
+        border-radius: 12px;
+        padding: 20px;
+        width: 100%;
+        border: 1px solid #eee;
+        animation: fadeIn 0.3s ease;
+      }
+
+      /* Show class toggled by JS */
+      .m-dropdown-list.show {
+        display: flex;
+      }
+
+      .m-sub-link {
+        font-size: 16px;
+        color: var(--text-body);
+        font-weight: 500;
+        transition: 0.3s;
+        text-decoration: none;
+        display: block;
+      }
+
+      /* Hover/Touch Effect for Mobile Dropdown Items */
+      .m-sub-link:hover,
+      .m-sub-link:active {
+        color: var(--header-orange);
+        transform: translateX(5px);
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(-10px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <style>
+      /* ===========================
+           INTERNAL CONTACT PAGE STYLES
+           =========================== */
+
+      :root {
+        --theme-yellow: #facc15;
+        --theme-blue: #1e3a8a;
+        --theme-black: #0f172a;
+        --theme-white: #ffffff;
+        --theme-gray: #f4f7f6;
+      }
+
+      body {
+        background-color: var(--theme-white);
+        color: var(--theme-black);
+        font-family: "Inter", sans-serif;
+      }
+
+      /* 1. Page Hero */
+      .page-hero {
+        height: 40vh;
+        background-color: var(--theme-blue);
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        overflow: hidden;
+      }
+
+      .page-hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(
+          circle at 70% 20%,
+          rgba(245, 220, 77, 0.1) 0%,
+          transparent 40%
+        );
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        padding: 0 5%;
+      }
+
+      .hero-content h1 {
+        font-size: 3.5rem;
+        color: var(--theme-white);
+        margin-bottom: 0.5rem;
+      }
+
+      .hero-content h1 span {
+        color: var(--theme-yellow);
+      }
+
+      .hero-content p {
+        font-size: 1.2rem;
+        color: rgba(255, 255, 255, 0.8);
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      /* 2. Contact Container */
+      .contact-section {
+        padding: 6rem 5%;
+        background: var(--theme-gray);
+      }
+
+      .contact-wrapper {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 4rem;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      /* Form Card */
+      .contact-form-card {
+        background: var(--theme-white);
+        padding: 3rem;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        border-top: 5px solid var(--theme-yellow);
+      }
+
+      .section-header h2 {
+        font-size: 2rem;
+        color: var(--theme-blue);
+        margin-bottom: 0.5rem;
+      }
+
+      .section-header p {
+        margin-bottom: 2rem;
+        color: #666;
+      }
+
+      .form-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+      }
+
+      .form-group {
+        margin-bottom: 1.5rem;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+        color: var(--theme-blue);
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        width: 100%;
+        padding: 1rem;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-family: inherit;
+        transition: all 0.3s;
+        background: #f9f9f9;
+      }
+
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        outline: none;
+        border-color: var(--theme-blue);
+        background: #fff;
+        box-shadow: 0 0 0 3px rgba(12, 37, 62, 0.1);
+      }
+
+      .full-width {
+        grid-column: span 2;
+      }
+
+      .btn-submit {
+        background: var(--theme-black);
+        color: var(--theme-white);
+        padding: 1rem 3rem;
+        border: none;
+        border-radius: 6px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: var(--transition);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        width: 100%;
+      }
+
+      .btn-submit:hover {
+        background: var(--theme-blue);
+        color: var(--theme-yellow);
+        transform: translateY(-3px);
+      }
+
+      /* Info & Map Column */
+      .info-map-column {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+
+      .info-card {
+        background: var(--theme-blue);
+        color: var(--theme-white);
+        padding: 2.5rem;
+        border-radius: 12px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .info-card::after {
+        content: "";
+        position: absolute;
+        bottom: -20px;
+        right: -20px;
+        width: 100px;
+        height: 100px;
+        background: var(--theme-yellow);
+        border-radius: 50%;
+        opacity: 0.2;
+      }
+
+      .info-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .info-item:last-child {
+        margin-bottom: 0;
+      }
+
+      .info-icon {
+        background: rgba(255, 255, 255, 0.1);
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        color: var(--theme-yellow);
+        font-size: 1.2rem;
+        flex-shrink: 0;
+      }
+
+      .info-content h4 {
+        color: var(--theme-yellow);
+        margin-bottom: 0.3rem;
+        font-size: 1.1rem;
+      }
+
+      .info-content p {
+        font-size: 0.95rem;
+        opacity: 0.9;
+        line-height: 1.5;
+        margin: 0;
+      }
+
+      /* Minimized Map */
+      .map-container {
+        height: 300px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        border: 4px solid var(--theme-white);
+      }
+
+      .map-container iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+      /* --- Components --- */
+      .social-links {
+        display: flex;
+        gap: 1rem;
+        margin-top: 2rem;
+      }
+
+      .social-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--theme-white);
+        transition: all 0.3s;
+        text-decoration: none;
+      }
+
+      .social-btn:hover {
+        background: var(--theme-yellow);
+        color: var(--theme-blue);
+      }
+
+      /* --- Responsive --- */
+      @media (max-width: 1024px) {
+        .contact-wrapper {
+          grid-template-columns: 1fr;
+          gap: 3rem;
+        }
+
+        .info-map-column {
+          flex-direction: row;
+          flex-wrap: wrap;
+        }
+
+        .info-card,
+        .map-container {
+          flex: 1;
+          min-width: 300px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .form-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .full-width {
+          grid-column: span 1;
+        }
+
+        .hero-content h1 {
+          font-size: 2.5rem;
+        }
+
+        .contact-form-card {
+          padding: 2rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .info-map-column {
+          flex-direction: column;
+        }
+
+        .page-hero {
+          height: 30vh;
+        }
+
+        .hero-content h1 {
+          font-size: 2rem;
+        }
+
+        .contact-section {
+          padding: 4rem 5%;
+        }
+
+        .contact-form-card {
+          padding: 1.5rem;
+        }
+
+        .map-container {
+          height: 250px;
+        }
+      }
+
+      /* 320px adjustments */
+      @media (max-width: 375px) {
+        .hero-content h1 {
+          font-size: 1.8rem;
+        }
+
+        .contact-form-card {
+          padding: 1.2rem;
+        }
+
+        .btn-submit {
+          padding: 0.8rem 1.5rem;
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="main-header">
+        <div class="main-header-inner">
+          <div class="logo-wrapper">
+            <a href="#" class="logo">
+              <img src="assets\mentor-logo.jpeg" alt="Logo" class="logo-img" />
+              <div class="logo-text-group">
+                <span class="logo-main">MENTOR</span>
+                <span class="logo-sub">ACADEMY</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="nav-wrapper">
+            <ul class="nav-menu">
+              <li class="nav-item">
+                <a href="home.html" class="nav-link">Home</a>
+              </li>
+              <li class="nav-item">
+                <a href="about.html" class="nav-link">About</a>
+              </li>
+              <li class="nav-item">
+                <a href="services.html" class="nav-link">Services</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  >Countries <i class="fa-solid fa-angle-down"></i
+                ></a>
+                <div class="dropdown-menu">
+                  <a href="malaysia.html" class="dropdown-item"
+                    >Study in Malaysia</a
+                  >
+                  <a href="singapore.html" class="dropdown-item"
+                    >Study in Singapore</a
+                  >
+                  <a href="UK.html" class="dropdown-item">Study in UK</a>
+                </div>
+              </li>
+              <li class="nav-item">
+                <a href="blogs.html" class="nav-link">Blogs</a>
+              </li>
+              <li class="nav-item">
+                <a href="contact.html" class="nav-link">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+
+          <button class="hamburger" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="info-ticker">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <div class="ticker-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>Call: +91 98765 43210</span>
+            </div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-mobile-screen"></i>
+              <span>Mobile: +91 99887 76655</span>
+            </div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Email: info@mentoracademy.edu</span>
+            </div>
+            <div class="ticker-socials">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="ticker-group">
+            <div class="ticker-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>Call: +91 98765 43210</span>
+            </div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-mobile-screen"></i>
+              <span>Mobile: +91 99887 76655</span>
+            </div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Email: info@mentoracademy.edu</span>
+            </div>
+            <div class="ticker-socials">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="ticker-group">
+            <div class="ticker-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>Call: +91 98765 43210</span>
+            </div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-mobile-screen"></i>
+              <span>Mobile: +91 99887 76655</span>
+            </div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Email: info@mentoracademy.edu</span>
+            </div>
+            <div class="ticker-socials">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="close-menu" id="closeBtn">
+        <i class="fa-solid fa-xmark"></i>
+      </div>
+      <a href="home.html" class="m-link">Home</a>
+      <a href="about.html" class="m-link">About</a>
+      <a href="services.html" class="m-link">Services</a>
+
+      <div class="m-dropdown-wrapper">
+        <div class="m-link m-dropdown-trigger" id="mDropdownTrigger">
+          Countries <i class="fa-solid fa-angle-down"></i>
+        </div>
+        <div class="m-dropdown-list" id="mDropdownList">
+          <a href="#" class="m-sub-link">Study in Malaysia</a>
+          <a href="#" class="m-sub-link">Study in Singapore</a>
+          <a href="#" class="m-sub-link">Study in UK</a>
+        </div>
+      </div>
+
+      <a href="#" class="m-link">Blogs</a>
+      <a href="contact.html" class="m-link">Contact Us</a>
+    </div>
+
+    <main>
+      <!-- Hero -->
+      <header class="page-hero">
+        <div class="hero-content reveal">
+          <h1>Get in <span>Touch</span></h1>
+          <p>
+            We'd love to hear from you. Reach out to us for any queries about
+            your study abroad journey.
+          </p>
+        </div>
+      </header>
+
+      <!-- Contact Section -->
+      <section class="contact-section">
+        <div class="contact-wrapper">
+          <!-- Left: Form -->
+          <div class="contact-form-card reveal">
+            <div class="section-header">
+              <h2>Send us a Message</h2>
+              <p>
+                Fill out the form below and our team will get back to you within
+                24 hours.
+              </p>
+            </div>
+            <form
+              action="#"
+              class="form-grid"
+              onsubmit="event.preventDefault(); alert('Sent!');"
+            >
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Doe" required />
+              </div>
+              <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="john@example.com" required />
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="+91 98765 43210" required />
+              </div>
+              <div class="form-group full-width">
+                <label>Interested Service</label>
+                <select>
+                  <option>Career Counseling</option>
+                  <option>University Selection</option>
+                  <option>Visa Assistance</option>
+                  <option>Test Preparation</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group full-width">
+                <label>Message</label>
+                <textarea
+                  rows="4"
+                  placeholder="How can we help you?"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-submit full-width">
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <!-- Right: Info & Map -->
+          <div class="info-map-column reveal">
+            <!-- Info Card -->
+            <div class="info-card">
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="info-content">
+                  <h4>Our Office</h4>
+                  <p>
+                    Plot No. 123, 4th Floor,<br />Tech Park, Hitech City,<br />Hyderabad,
+                    500081
+                  </p>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                <div class="info-content">
+                  <h4>Call Us</h4>
+                  <p>+91 98765 43210<br />+91 40 1234 5678</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                <div class="info-content">
+                  <h4>Email Us</h4>
+                  <p>admissions@mcsacademy.com<br />info@mcsacademy.com</p>
+                </div>
+              </div>
+
+              <div class="social-links">
+                <a href="#" class="social-btn"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a href="#" class="social-btn"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" class="social-btn"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+                <a href="#" class="social-btn"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+              </div>
+            </div>
+
+            <!-- Professional Minimized Map -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15224.997548325785!2d78.3725!3d17.4485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDI2JzU0LjYiTiA3OMKwMjInMjEuMCJF!5e0!3m2!1sen!2sin!4v1631234567890!5m2!1sen!2sin"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="main-footer" id="contact">
+      <div class="footer-bg-animation"></div>
+      <div class="footer-glass-overlay"></div>
+
+      <div class="footer-top-strip"></div>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="#" class="footer-logo-container">
+              <img
+                src="assets\mentor-logo.jpeg"
+                alt="Logo"
+                class="footer-logo-img"
+              />
+              <div class="footer-logo-text">
+                <span class="footer-main-text">MENTOR</span>
+                <span class="footer-sub-text">ACADEMY</span>
+              </div>
+            </a>
+            <p>
+              Empowering students to achieve their global education dreams. With
+              over 12 years of experience, we connect you to the best
+              universities worldwide.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="f-social-icon"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" class="f-social-icon"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="f-social-icon"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+              <a href="#" class="f-social-icon"
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="home.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="blogs.html">Blogs</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-heading">Countries</h4>
+            <ul class="footer-links">
+              <li><a href="malaysia.html">Study in Malaysia</a></li>
+              <li><a href="singapore.html">Study in Singapore</a></li>
+              <li><a href="UK.html">Study in UK</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-heading">Get in Touch</h4>
+            <ul class="contact-list">
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Madhapur, 100 ft road, Hyderabad, Telangana, 500081</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 98765 43210</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <span>info@mentoracademy.edu</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          &copy; 2026 Mentor Academy Consultancy Services. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // 1. Mobile Menu Logic
+      const menuBtn = document.getElementById("menuBtn");
+      const closeBtn = document.getElementById("closeBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      if (menuBtn && closeBtn && mobileMenu) {
+        menuBtn.addEventListener("click", () => {
+          mobileMenu.classList.add("active");
+        });
+        closeBtn.addEventListener("click", () => {
+          mobileMenu.classList.remove("active");
+        });
+      }
+
+      // 2. Mobile Dropdown Toggle
+      // Get the specific elements for the Countries dropdown
+      const mDropdownTrigger = document.getElementById("mDropdownTrigger");
+      const mDropdownList = document.getElementById("mDropdownList");
+
+      if (mDropdownTrigger && mDropdownList) {
+        mDropdownTrigger.addEventListener("click", (e) => {
+          e.stopPropagation(); // Prevent bubbling just in case
+          // Toggle visibility class
+          mDropdownList.classList.toggle("show");
+          // Toggle arrow rotation class
+          mDropdownTrigger.classList.toggle("active");
+        });
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        gsap.registerPlugin(ScrollTrigger);
+
+        gsap.utils.toArray(".reveal").forEach((element) => {
+          gsap.fromTo(
+            element,
+            { y: 50, opacity: 0 },
+            {
+              y: 0,
+              opacity: 1,
+              duration: 0.8,
+              ease: "power2.out",
+              scrollTrigger: {
+                trigger: element,
+                start: "top 85%",
+              },
+            }
+          );
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,2810 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+      Mentor Academy | Best Study Abroad & Overseas Education Consultants
+    </title>
+    <meta
+      name="description"
+      content="Mentor Academy is a leading study abroad consultancy helping students achieve their dreams of global education with expert counseling, test prep, and visa assistance."
+    />
+    <meta
+      name="keywords"
+      content="study abroad, education consultants, overseas education, university admissions, visa assistance, IELTS coaching"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mentoracademy.com/" />
+    <meta property="og:title" content="Mentor Academy | Empower Your Future" />
+    <meta
+      property="og:description"
+      content="Join 10,000+ students who achieved their dreams with our expert global education counseling."
+    />
+    <meta property="og:image" content="./assets/hero.jpg" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://mentoracademy.com/" />
+    <meta
+      property="twitter:title"
+      content="Mentor Academy | Empower Your Future"
+    />
+    <meta
+      property="twitter:description"
+      content="Join 10,000+ students who achieved their dreams with our expert global education counseling."
+    />
+    <meta property="twitter:image" content="./assets/hero.jpg" />
+
+    <link rel="canonical" href="https://mentoracademy.com/" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <script
+      src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs"
+      type="module"
+    ></script>
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1E3A8A",
+              secondary: "#FACC15",
+              "background-light": "#FFFFFF",
+              "background-dark": "#0F172A",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.75rem",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* =========================================
+         1. HEADER & FOOTER CSS (From Reference)
+         ========================================= */
+      :root {
+        /* Header Colors */
+        --header-orange: #e6a734;
+        --header-blue: #1565c0;
+
+        /* Theme Colors */
+        --primary: #4f46e5;
+        --accent: #f59e0b;
+        --dark: #0f172a;
+        --text-body: #475569;
+        --white: #ffffff;
+        --transition: all 0.3s ease;
+        --container: 1280px;
+      }
+
+      /* Basic Resets for Header/Footer elements */
+      .site-header a,
+      .main-footer a {
+        text-decoration: none;
+        color: inherit;
+        transition: var(--transition);
+      }
+      .site-header ul,
+      .main-footer ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      /* HEADER STYLES */
+      .site-header {
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        background: transparent;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+      }
+
+      .main-header {
+        background-color: var(--header-blue);
+        height: 80px;
+        position: relative;
+        display: flex;
+        order: 1;
+        z-index: 2;
+      }
+
+      .main-header-inner {
+        width: 100%;
+        max-width: var(--container);
+        margin: 0 auto;
+        display: flex;
+        height: 100%;
+        padding: 0 24px;
+        justify-content: space-between;
+      }
+
+      /* Ticker */
+      .info-ticker {
+        background-color: var(--header-orange);
+        color: white;
+        font-size: 14px;
+        padding: 10px 0;
+        font-weight: 500;
+        overflow: hidden;
+        white-space: nowrap;
+        order: 2;
+        position: relative;
+        z-index: 1;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .ticker-track {
+        display: flex;
+        gap: 50px;
+        width: max-content;
+        animation: tickerScroll 25s linear infinite;
+      }
+
+      .info-ticker:hover .ticker-track {
+        animation-play-state: paused;
+      }
+
+      .ticker-group {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+      }
+
+      .ticker-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .ticker-item i {
+        font-size: 14px;
+        opacity: 0.9;
+      }
+
+      .ticker-socials {
+        display: flex;
+        gap: 15px;
+        margin-left: 20px;
+        padding-left: 20px;
+        border-left: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      .ticker-socials a {
+        color: white;
+      }
+
+      @keyframes tickerScroll {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      /* Logo Area */
+      .logo-wrapper {
+        background: white;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        padding-right: 60px;
+        padding-left: 0;
+        position: relative;
+        z-index: 2;
+        clip-path: polygon(0 0, 100% 0, 85% 100%, 0% 100%);
+        width: 350px;
+      }
+
+      .logo {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        line-height: 1;
+        text-decoration: none;
+      }
+
+      .logo-img {
+        height: 65px;
+        width: auto;
+        display: block;
+        border-radius: 12px;
+        padding-left: 0;
+        object-fit: contain;
+      }
+
+      .logo-text-group {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .logo-main {
+        font-family: "Outfit", sans-serif;
+        font-weight: 800;
+        font-size: 26px;
+        color: var(--header-blue);
+        text-transform: uppercase;
+        line-height: 0.9;
+        letter-spacing: 0.5px;
+      }
+
+      .logo-sub {
+        font-family: "Outfit", sans-serif;
+        font-size: 14px;
+        color: var(--header-orange);
+        text-transform: uppercase;
+        font-weight: 700;
+        letter-spacing: 2px;
+        margin-top: 2px;
+      }
+
+      /* Nav */
+      .nav-wrapper {
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 30px;
+      }
+
+      .nav-menu {
+        display: flex;
+        align-items: center;
+        gap: 0;
+        height: 100%;
+      }
+
+      .nav-item {
+        position: relative;
+        height: 100%;
+        display: flex;
+        align-items: center;
+      }
+
+      .nav-link {
+        color: white;
+        font-weight: 600;
+        font-size: 15px;
+        padding: 0 18px;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        transition: 0.3s;
+      }
+
+      .nav-link:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+
+      /* Dropdown */
+      .dropdown-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: white;
+        min-width: 240px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        border-top: 3px solid var(--header-orange);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(20px);
+        transition: all 0.3s ease;
+        z-index: 100;
+      }
+
+      .nav-item:hover .dropdown-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .dropdown-item {
+        display: block;
+        padding: 12px 20px;
+        color: var(--dark);
+        font-size: 14px;
+        font-weight: 500;
+        border-bottom: 1px solid #f1f5f9;
+        transition: 0.2s;
+      }
+
+      .dropdown-item:hover {
+        background-color: #fff8f3;
+        color: var(--header-orange);
+        padding-left: 25px;
+      }
+
+      .hamburger {
+        display: none;
+        color: white;
+        font-size: 24px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        margin-left: 20px;
+      }
+
+      /* Mobile Menu */
+      .mobile-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: white;
+        z-index: 1001;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        transform: translateY(-100%);
+        transition: 0.5s ease-in-out;
+        overflow-y: auto;
+      }
+
+      .mobile-menu.active {
+        transform: translateY(0);
+      }
+
+      .m-link {
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--dark);
+        cursor: pointer;
+        display: block;
+        text-decoration: none;
+      }
+
+      .close-menu {
+        position: absolute;
+        top: 30px;
+        right: 30px;
+        font-size: 30px;
+        cursor: pointer;
+      }
+
+      /* --- MOBILE DROPDOWN STYLES --- */
+      .m-dropdown-wrapper {
+        text-align: center;
+        width: 100%;
+        max-width: 300px;
+      }
+      .m-dropdown-trigger {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        cursor: pointer;
+      }
+      .m-dropdown-trigger i {
+        font-size: 18px;
+        transition: transform 0.3s ease;
+      }
+      .m-dropdown-trigger.active i {
+        transform: rotate(180deg);
+        color: var(--header-orange);
+      }
+      .m-dropdown-list {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+        background: #f8fafc;
+        border-radius: 12px;
+        padding: 20px;
+        width: 100%;
+        border: 1px solid #eee;
+        animation: fadeIn 0.3s ease;
+      }
+      .m-dropdown-list.show {
+        display: flex;
+      }
+      .m-sub-link {
+        font-size: 16px;
+        color: var(--text-body);
+        font-weight: 500;
+        transition: 0.3s;
+        text-decoration: none;
+        display: block;
+      }
+      .m-sub-link:hover,
+      .m-sub-link:active {
+        color: var(--header-orange);
+        transform: translateX(5px);
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(-10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* FOOTER STYLES */
+      .main-footer {
+        position: relative;
+        background: transparent;
+        color: #e3f2fd;
+        overflow: hidden;
+        margin-top: auto;
+      }
+
+      .footer-bg-animation {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url("https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1920&auto=format&fit=crop")
+          no-repeat center center;
+        background-size: cover;
+        z-index: -2;
+        animation: footerBreath 25s infinite alternate ease-in-out;
+      }
+
+      .footer-glass-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(21, 101, 192, 0.75);
+        backdrop-filter: blur(4px);
+        -webkit-backdrop-filter: blur(4px);
+        z-index: -1;
+      }
+
+      @keyframes footerBreath {
+        0% {
+          transform: scale(1);
+        }
+        100% {
+          transform: scale(1.15);
+        }
+      }
+
+      .footer-top-strip {
+        height: 6px;
+        background: var(--header-orange);
+        width: 100%;
+        position: relative;
+        z-index: 2;
+      }
+
+      .main-footer .container {
+        padding-top: 80px;
+        padding-bottom: 30px;
+        position: relative;
+        z-index: 2;
+        max-width: var(--container);
+        margin: 0 auto;
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+        gap: 40px;
+        margin-bottom: 60px;
+      }
+
+      .footer-logo-container {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 20px;
+        text-decoration: none;
+      }
+
+      .footer-logo-img {
+        height: 60px;
+        width: auto;
+        border-radius: 12px;
+        display: block;
+      }
+
+      .footer-logo-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        line-height: 1;
+      }
+
+      .footer-main-text {
+        font-family: "Outfit", sans-serif;
+        font-weight: 800;
+        font-size: 24px;
+        color: white;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .footer-sub-text {
+        font-family: "Outfit", sans-serif;
+        font-size: 14px;
+        color: var(--header-orange);
+        text-transform: uppercase;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        margin-top: 2px;
+      }
+
+      .footer-col p {
+        font-size: 15px;
+        line-height: 1.6;
+        opacity: 0.9;
+        margin-bottom: 25px;
+        color: white;
+      }
+
+      .footer-socials {
+        display: flex;
+        gap: 15px;
+      }
+
+      .f-social-icon {
+        width: 36px;
+        height: 36px;
+        background: rgba(255, 255, 255, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        color: white;
+        transition: 0.3s;
+      }
+
+      .f-social-icon:hover {
+        background: var(--header-orange);
+        transform: translateY(-3px);
+      }
+
+      .footer-heading {
+        color: white;
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 25px;
+        position: relative;
+        padding-bottom: 10px;
+      }
+
+      .footer-heading::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 40px;
+        height: 3px;
+        background: var(--header-orange);
+      }
+
+      .footer-links li {
+        margin-bottom: 12px;
+      }
+
+      .footer-links a {
+        color: #e3f2fd;
+        font-size: 15px;
+        transition: 0.3s;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .footer-links a:hover {
+        color: var(--header-orange);
+        padding-left: 5px;
+      }
+
+      .footer-links a::before {
+        content: "\f105";
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        font-size: 12px;
+        color: var(--header-orange);
+      }
+
+      .contact-list li {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 20px;
+        align-items: flex-start;
+      }
+
+      .contact-list i {
+        color: var(--header-orange);
+        font-size: 18px;
+        margin-top: 4px;
+      }
+
+      .contact-list span {
+        font-size: 15px;
+        color: #e3f2fd;
+      }
+
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        padding-top: 30px;
+        text-align: center;
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      /* =========================================
+         2. RESPONSIVE MEDIA QUERIES (Header/Footer)
+         ========================================= */
+
+      /* TABLET VIEW */
+      @media (max-width: 992px) {
+        .logo-wrapper {
+          width: 250px;
+          padding-right: 40px;
+        }
+        .nav-link {
+          font-size: 13px;
+          padding: 0 10px;
+        }
+        /* Side by Side Footer for Tablet */
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 40px;
+        }
+        .footer-col {
+          align-items: flex-start;
+          text-align: left;
+        }
+      }
+
+      /* MOBILE VIEW */
+      @media (max-width: 768px) {
+        .main-header {
+          height: 60px;
+          background: var(--white);
+        }
+        .main-header-inner {
+          padding: 0 15px;
+        }
+        .logo-wrapper {
+          width: 100%;
+          clip-path: none;
+          background: transparent;
+          padding-right: 0;
+        }
+        .logo-img {
+          height: 45px;
+        }
+        .logo-main {
+          font-size: 20px;
+        }
+        .logo-sub {
+          font-size: 11px;
+        }
+        .nav-wrapper {
+          display: none;
+        }
+        .hamburger {
+          display: block;
+          color: var(--header-blue);
+        }
+        .info-ticker {
+          display: block;
+          padding: 8px 0;
+        }
+      }
+
+      /* STACKED FOOTER FOR SMALL MOBILES */
+      @media (max-width: 600px) {
+        .footer-grid {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+        .footer-col {
+          text-align: center;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+        .footer-logo-container {
+          justify-content: center;
+        }
+        .footer-heading::after {
+          left: 50%;
+          transform: translateX(-50%);
+        }
+        .footer-socials,
+        .footer-links a {
+          justify-content: center;
+        }
+        .footer-col:nth-child(4) {
+          display: none; /* Optional: Hide contact col to save space */
+        }
+      }
+
+      /* =========================================
+         3. EXISTING CONTENT STYLES
+         ========================================= */
+
+      /* Adjust existing content to account for fixed header */
+      main {
+        padding-top: 140px;
+      }
+      @media (max-width: 768px) {
+        main {
+          padding-top: 110px;
+        }
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        overflow-x: hidden;
+      }
+
+      /* Reveal Animation */
+      .reveal {
+        opacity: 0;
+        filter: blur(4px);
+        transform: translateY(20px) scale(0.99) translateZ(0);
+        transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        will-change: opacity, filter, transform;
+      }
+      .reveal.active {
+        opacity: 1;
+        filter: blur(0);
+        transform: translateY(0) scale(1);
+      }
+
+      /* Heading Specific Animation */
+      .reveal-header {
+        background: linear-gradient(90deg, #000, #444, #000);
+        background-size: 200% auto;
+        color: transparent;
+        -webkit-background-clip: text;
+        background-clip: text;
+        animation: textShimmer 3s linear infinite;
+      }
+      .dark .reveal-header {
+        background: linear-gradient(90deg, #fff, #888, #fff);
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        background-clip: text;
+      }
+
+      /* Staggered Children Reveal */
+      .reveal-stagger > * {
+        opacity: 0;
+        filter: blur(2px);
+        transform: translateY(10px) translateZ(0);
+        transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+      }
+      .reveal.active .reveal-stagger > *:nth-child(1) {
+        transition-delay: 0.1s;
+        opacity: 1;
+        filter: blur(0);
+        transform: translateY(0);
+      }
+      .reveal.active .reveal-stagger > *:nth-child(2) {
+        transition-delay: 0.2s;
+        opacity: 1;
+        filter: blur(0);
+        transform: translateY(0);
+      }
+      .reveal.active .reveal-stagger > *:nth-child(3) {
+        transition-delay: 0.3s;
+        opacity: 1;
+        filter: blur(0);
+        transform: translateY(0);
+      }
+      .reveal.active .reveal-stagger > *:nth-child(4) {
+        transition-delay: 0.4s;
+        opacity: 1;
+        filter: blur(0);
+        transform: translateY(0);
+      }
+      @keyframes textShimmer {
+        to {
+          background-position: 200% center;
+        }
+      }
+
+      /* Hero styles */
+      .hero-gradient {
+        background: linear-gradient(
+          135deg,
+          rgba(30, 58, 138, 0.95) 0%,
+          rgba(15, 23, 42, 0.8) 100%
+        );
+      }
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+
+      /* FAQ Interactivity */
+      .faq-state:checked + .faq-header .plus-icon {
+        transform: rotate(45deg);
+      }
+      .faq-state:checked ~ .faq-content {
+        max-height: 500px;
+        padding-top: 1.5rem;
+        padding-bottom: 1.5rem;
+      }
+
+      /* Hero Animations */
+      .hero-card-img {
+        border-radius: 2rem;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        border: 4px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        animation: float 6s ease-in-out infinite,
+          slideInUp 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+        max-height: 600px;
+        width: auto;
+        object-fit: cover;
+        transform-origin: center center;
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateY(0px) rotate(0deg);
+        }
+        50% {
+          transform: translateY(-20px) rotate(1deg);
+        }
+        100% {
+          transform: translateY(0px) rotate(0deg);
+        }
+      }
+
+      @keyframes slideInUp {
+        0% {
+          opacity: 0;
+          transform: translateY(100px) scale(0.9);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+      .hero-overlay-img {
+        position: absolute;
+        bottom: -10%;
+        right: -10%;
+        width: 65%;
+        height: auto;
+        object-fit: contain;
+        filter: drop-shadow(0 25px 50px rgba(0, 0, 0, 0.25));
+        animation: floatReverse 6s ease-in-out infinite;
+        z-index: 20;
+        border-radius: 2rem;
+      }
+
+      @keyframes floatReverse {
+        0% {
+          transform: translateY(0px) rotate(0deg);
+        }
+        50% {
+          transform: translateY(25px) rotate(-2deg);
+        }
+        100% {
+          transform: translateY(0px) rotate(0deg);
+        }
+      }
+
+      /* Marquee Tracks */
+      .marquee-track-left {
+        animation: scroll-left 40s linear infinite;
+      }
+      .marquee-track-right {
+        animation: scroll-right 40s linear infinite;
+      }
+
+      @keyframes scroll-left {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      @keyframes scroll-right {
+        0% {
+          transform: translateX(-50%);
+        }
+        100% {
+          transform: translateX(0);
+        }
+      }
+
+      /* University Highlights */
+      .uni-name-animated {
+        font-family: "Outfit", sans-serif;
+        font-weight: 800;
+        font-size: 2.5rem;
+        white-space: nowrap;
+        background: linear-gradient(to right, #1e3a8a, #facc15, #1e3a8a);
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        animation: shine 3s linear infinite;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      @keyframes shine {
+        to {
+          background-position: 200% center;
+        }
+      }
+
+      .marquee-track-left img,
+      .marquee-track-right img {
+        transition: transform 0.3s ease, filter 0.3s ease;
+      }
+
+      .marquee-track-left img:hover,
+      .marquee-track-right img:hover {
+        transform: scale(1.1);
+        filter: grayscale(0);
+      }
+
+      .uni-name-animated:hover {
+        animation: pulse-glow 1.5s infinite alternate;
+      }
+
+      @keyframes pulse-glow {
+        from {
+          filter: drop-shadow(0 0 2px rgba(250, 204, 21, 0.5));
+        }
+        to {
+          filter: drop-shadow(0 0 10px rgba(250, 204, 21, 0.8));
+          transform: scale(1.05);
+        }
+      }
+
+      /* Back to Top Button */
+      #backToTop {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        width: 50px;
+        height: 50px;
+        background: #1e3a8a;
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+        z-index: 99;
+      }
+      #backToTop.show {
+        opacity: 1;
+        visibility: visible;
+        bottom: 40px;
+      }
+      #backToTop:hover {
+        background: #facc15;
+        color: #1e3a8a;
+        transform: translateY(-5px);
+      }
+      /* Scroll Progress Bar */
+      #scrollProgress {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 0%;
+        height: 4px;
+        background: linear-gradient(to right, #facc15, #1e3a8a);
+        z-index: 1000;
+        transition: width 0.1s ease;
+      }
+
+      /* Custom Cursor Glow */
+      #cursorGlow {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 400px;
+        height: 400px;
+        background: radial-gradient(
+          circle,
+          rgba(250, 204, 21, 0.08) 0%,
+          transparent 70%
+        );
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 1;
+        will-change: transform;
+        transform: translate3d(-50%, -50%, 0);
+      }
+
+      /* Glassmorphism */
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+        transform: translateZ(0);
+      }
+      .dark .glass-card {
+        background: rgba(15, 23, 42, 0.7);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      /* Marquee Hover Pause */
+      .marquee-container:hover .marquee-track-left,
+      .marquee-container:hover .marquee-track-right {
+        animation-play-state: paused;
+      }
+
+      /* Form Polish */
+      .form-input:focus-within {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px -5px rgba(250, 204, 21, 0.2);
+      }
+
+      /* 3D Tilt Effect */
+      .tilt-container {
+        perspective: 1000px;
+      }
+      .tilt-card {
+        transition: transform 0.2s ease-out;
+        transform-style: preserve-3d;
+      }
+      .tilt-card:hover {
+        transform: rotateX(5deg) rotateY(10deg);
+      }
+      .tilt-card img {
+        transform: translateZ(50px);
+        transition: transform 0.5s ease;
+      }
+      .tilt-card:hover img {
+        transform: translateZ(80px) scale(1.05);
+      }
+
+      /* Vision/Mission Hover Glow */
+      .info-card {
+        transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        position: relative;
+        overflow: hidden;
+      }
+      .info-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(
+          circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+          rgba(250, 204, 21, 0.15) 0%,
+          transparent 70%
+        );
+        opacity: 0;
+        transition: opacity 0.4s;
+        pointer-events: none;
+      }
+      .info-card:hover::before {
+        opacity: 1;
+      }
+      .info-card:hover {
+        transform: translateY(-5px) scale(1.02);
+        border-color: rgba(250, 204, 21, 0.4);
+        box-shadow: 0 20px 40px -15px rgba(31, 38, 135, 0.15);
+      }
+    </style>
+  </head>
+
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300"
+  >
+    <div id="scrollProgress"></div>
+    <div id="cursorGlow"></div>
+
+    <header class="site-header">
+      <div class="main-header">
+        <div class="main-header-inner">
+          <div class="logo-wrapper">
+            <a href="#" class="logo">
+              <img src="assets/mentor-logo.jpeg" alt="Logo" class="logo-img" />
+              <div class="logo-text-group">
+                <span class="logo-main">MENTOR</span>
+                <span class="logo-sub">ACADEMY</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="nav-wrapper">
+            <ul class="nav-menu">
+              <li class="nav-item">
+                <a href="home.html" class="nav-link">Home</a>
+              </li>
+              <li class="nav-item">
+                <a href="about.html" class="nav-link">About</a>
+              </li>
+              <li class="nav-item">
+                <a href="services.html" class="nav-link">Services</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  >Countries <i class="fa-solid fa-angle-down"></i
+                ></a>
+                <div class="dropdown-menu">
+                  <a href="malaysia.html" class="dropdown-item"
+                    >Study in Malaysia</a
+                  >
+                  <a href="singapore.html" class="dropdown-item"
+                    >Study in Singapore</a
+                  >
+                  <a href="UK.html" class="dropdown-item">Study in UK</a>
+                </div>
+              </li>
+              <li class="nav-item">
+                <a href="blogs.html" class="nav-link">Blogs</a>
+              </li>
+              <li class="nav-item">
+                <a href="contact.html" class="nav-link">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+
+          <button class="hamburger" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="info-ticker">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <div class="ticker-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>Call: +91 98765 43210</span>
+            </div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-mobile-screen"></i>
+              <span>Mobile: +91 99887 76655</span>
+            </div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Email: info@mentoracademy.edu</span>
+            </div>
+            <div class="ticker-socials">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="ticker-group">
+            <div class="ticker-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>Call: +91 98765 43210</span>
+            </div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-mobile-screen"></i>
+              <span>Mobile: +91 99887 76655</span>
+            </div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Email: info@mentoracademy.edu</span>
+            </div>
+            <div class="ticker-socials">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="close-menu" id="closeBtn">
+        <i class="fa-solid fa-xmark"></i>
+      </div>
+      <a href="index.html" class="m-link">Home</a>
+      <a href="about.html" class="m-link">About</a>
+      <a href="#services" class="m-link">Services</a>
+
+      <div class="m-dropdown-wrapper">
+        <div class="m-link m-dropdown-trigger" id="mDropdownTrigger">
+          Countries <i class="fa-solid fa-angle-down"></i>
+        </div>
+        <div class="m-dropdown-list" id="mDropdownList">
+          <a href="malaysia.html" class="m-sub-link">Study in Malaysia</a>
+          <a href="singapore.html" class="m-sub-link">Study in Singapore</a>
+          <a href="uk.html" class="m-sub-link">Study in UK</a>
+        </div>
+      </div>
+
+      <a href="blog.html" class="m-link">Blogs</a>
+      <a href="contact.html" class="m-link">Contact Us</a>
+    </div>
+    <main>
+      <section
+        class="relative min-h-[85vh] flex items-center overflow-hidden reveal"
+      >
+        <div class="absolute inset-0 z-0">
+          <dotlottie-player
+            src="https://assets-v2.lottiefiles.com/a/398a31ba-1177-11ee-ac59-773da4297dcc/kvAFNMzRHi.lottie"
+            background="transparent"
+            speed="1"
+            style="width: 100%; height: 100%"
+            loop
+            autoplay
+          ></dotlottie-player>
+        </div>
+        <div
+          class="relative z-10 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center py-24 md:py-32"
+        >
+          <div class="space-y-8 reveal-stagger">
+            <h1
+              class="text-6xl md:text-7xl font-black text-slate-900 leading-[1.1] drop-shadow-sm reveal-header"
+            >
+              Empower Your
+              <span class="text-yellow-500 drop-shadow-md">Future</span> with
+              Mentor Academy
+            </h1>
+            <p
+              class="text-xl text-slate-800 font-medium max-w-2xl leading-relaxed"
+            >
+              Navigating global education shouldn't be hard. Join 10,000+
+              students who achieved their dreams with our expert counseling.
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <button
+                class="bg-yellow-400 text-slate-900 px-8 py-4 rounded-2xl font-black text-lg hover:shadow-2xl hover:-translate-y-1 hover:bg-yellow-300 transition-all border-2 border-slate-900"
+                aria-label="Book Free Consultation"
+              >
+                Book Free Consultation
+              </button>
+              <button
+                class="bg-black text-yellow-400 border-2 border-black px-8 py-4 rounded-2xl font-black text-lg hover:bg-slate-800 transition-all shadow-xl"
+                aria-label="Explore Programs"
+              >
+                Explore Programs
+              </button>
+            </div>
+          </div>
+          <div
+            class="hidden md:flex justify-center items-center relative perspective-1000"
+          >
+            <div
+              class="absolute -inset-4 bg-secondary/20 rounded-[2.5rem] blur-3xl animate-pulse"
+            ></div>
+            <img
+              src="./assets/hero.jpg"
+              alt="Student Success"
+              class="hero-card-img relative z-10 w-full hover:scale-[1.02] transition-transform duration-500"
+            />
+            <img
+              src="./assets/student-overlay.png"
+              alt="Happy Student"
+              class="hero-overlay-img"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-16 bg-slate-50 dark:bg-slate-900/50 reveal"
+        id="universities"
+      >
+        <div class="max-w-7xl mx-auto px-6">
+          <p
+            class="text-center text-slate-500 dark:text-slate-400 font-semibold mb-10 tracking-widest uppercase text-sm"
+          >
+            Our Partner Universities
+          </p>
+          <div class="relative overflow-hidden">
+            <div class="marquee-container mb-12">
+              <div
+                class="marquee-track-left flex items-center gap-16 md:gap-24 grayscale opacity-70 hover:grayscale-0 transition-all"
+              >
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/f/ff/University_of_Leicester_Logo.svg"
+                  alt="University of Leicester"
+                  class="h-24 w-auto object-contain"
+                  loading="lazy"
+                />
+                <span class="uni-name-animated">Portsmouth</span>
+                <img
+                  src="./assets/queens.jpg"
+                  alt="Queen's University Belfast"
+                  class="h-24 w-auto object-contain"
+                  loading="lazy"
+                />
+                <span class="uni-name-animated">Aivancity</span>
+                <img
+                  src="./assets/arden.jpg"
+                  alt="University of Hertfordshire"
+                  class="h-24 w-auto object-contain"
+                  loading="lazy"
+                />
+                <span class="uni-name-animated">Heriot-Watt</span>
+
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/f/ff/University_of_Leicester_Logo.svg"
+                  alt="University of Leicester"
+                  class="h-24 w-auto object-contain"
+                  loading="lazy"
+                />
+                <span class="uni-name-animated">Portsmouth</span>
+                <img
+                  src="./assets/queens.jpg"
+                  alt="Queen's University Belfast"
+                  class="h-24 w-auto object-contain"
+                  loading="lazy"
+                />
+                <span class="uni-name-animated">Aivancity</span>
+                <img
+                  src="./assets/arden.jpg"
+                  alt="University of Hertfordshire"
+                  class="h-24 w-auto object-contain"
+                  loading="lazy"
+                />
+                <span class="uni-name-animated">Heriot-Watt</span>
+              </div>
+            </div>
+
+            <div class="marquee-container">
+              <div
+                class="marquee-track-right flex items-center gap-16 md:gap-24 grayscale opacity-70 hover:grayscale-0 transition-all"
+              >
+                <span class="uni-name-animated">Leicester</span>
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Heriot-Watt_University_logo.svg"
+                  alt="Heriot Watt University"
+                  class="h-24 w-auto object-contain"
+                />
+                <span class="uni-name-animated">Middlesex</span>
+                <img
+                  src="https://services.ibat.ie/images/ibat-logo.png"
+                  alt="ibat College Dublin"
+                  class="h-24 w-auto object-contain"
+                />
+                <span class="uni-name-animated">Murdoch</span>
+                <img
+                  src="./assets/portsmouth.jpeg"
+                  alt="Stony Brook University"
+                  class="h-24 w-auto object-contain"
+                />
+                <span class="uni-name-animated">Belfast</span>
+
+                <span class="uni-name-animated">Leicester</span>
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Heriot-Watt_University_logo.svg"
+                  alt="Heriot Watt University"
+                  class="h-24 w-auto object-contain"
+                />
+                <span class="uni-name-animated">Middlesex</span>
+                <img
+                  src="https://services.ibat.ie/images/ibat-logo.png"
+                  alt="ibat College Dublin"
+                  class="h-24 w-auto object-contain"
+                />
+                <span class="uni-name-animated">Murdoch</span>
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Stony_Brook_University_logo.svg"
+                  alt="Stony Brook University"
+                  class="h-24 w-auto object-contain"
+                />
+                <span class="uni-name-animated">Belfast</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="py-24 bg-white dark:bg-background-dark reveal"
+        id="experts"
+      >
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="text-center mb-16 reveal-stagger">
+            <h2
+              class="text-4xl font-extrabold text-primary dark:text-white mb-4 reveal-header"
+            >
+              Meet Our Expert Counselors
+            </h2>
+            <div class="w-20 h-1.5 bg-secondary mx-auto rounded-full"></div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div
+              class="bg-white dark:bg-slate-800 p-8 rounded-3xl border-2 border-primary/5 hover:border-primary/20 shadow-sm hover:shadow-xl transition-all text-center group"
+            >
+              <div class="relative w-32 h-32 mx-auto mb-6">
+                <img
+                  alt="Expert Counselor"
+                  class="w-full h-full object-cover rounded-full ring-4 ring-primary/10 group-hover:ring-primary/30 transition-all"
+                  loading="lazy"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxhyPCisbpjLWZNlpqK5Mp8HqrYDPZPDesXzd5la4AhhmFt0Bv-oqDVluWatBh9LlpMjRJIMfXFlm9yVlf3C7zTLVB80nkWZPYlxFBfq5BVk_zPmRN4ki__tBnBOiy3w4syuEYjP4Zwjt2Acr4FXoi8UJKlQI51kPE5n5CLskf6wm9Dbu701EkWVCXaaTY7TLe2-R31jCue84fnWa55-RUyY-OesetSrWhUKxF-IqJX3DGvcJWFqOHT1-WxbQWDe65TU_R_AoKA65x"
+                />
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">
+                Dr. Arpit Sharma
+              </h3>
+              <p
+                class="text-primary dark:text-secondary font-semibold text-sm mb-2"
+              >
+                Senior Education Consultant
+              </p>
+              <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">
+                UK & Europe Expert
+              </p>
+              <a
+                class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/5 text-primary hover:bg-primary hover:text-white transition-colors"
+                href="#"
+                aria-label="LinkedIn Profile"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+            <div
+              class="bg-white dark:bg-slate-800 p-8 rounded-3xl border-2 border-primary/5 hover:border-primary/20 shadow-sm hover:shadow-xl transition-all text-center group"
+            >
+              <div class="relative w-32 h-32 mx-auto mb-6">
+                <img
+                  alt="Expert Counselor"
+                  class="w-full h-full object-cover rounded-full ring-4 ring-primary/10 group-hover:ring-primary/30 transition-all"
+                  loading="lazy"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuC51Mm6nb7gahuJA9DGY3wFrprUQ8NcgUmcETv0EzF8uY8SAO-eBy2gAyGh-ASkHvvO4Cyivp895LKa1jlsHS-PtBpVAIqZuh4V-qFw615YjoJ-E5j3NwF6vGaKsY-a4n_wrghHay3mEQV7tCZOKYHV6m0xDJCprSQSZqtEkAmaTF3f_284Q3kvef9ZhdxuDD2hP5BmrSgOM92F8_scF5n90VCEHlLpIAhdagkeL7wEYMO2mIZDBt6KESJWNELPezahKZjj_Ka7CiPF"
+                />
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">
+                Sarah Jenkins
+              </h3>
+              <p
+                class="text-primary dark:text-secondary font-semibold text-sm mb-2"
+              >
+                Academic Advisor
+              </p>
+              <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">
+                USA & Canada Specialist
+              </p>
+              <a
+                class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/5 text-primary hover:bg-primary hover:text-white transition-colors"
+                href="#"
+                aria-label="LinkedIn Profile"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+            <div
+              class="bg-white dark:bg-slate-800 p-8 rounded-3xl border-2 border-primary/5 hover:border-primary/20 shadow-sm hover:shadow-xl transition-all text-center group"
+            >
+              <div class="relative w-32 h-32 mx-auto mb-6">
+                <img
+                  alt="Expert Counselor"
+                  class="w-full h-full object-cover rounded-full ring-4 ring-primary/10 group-hover:ring-primary/30 transition-all"
+                  loading="lazy"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsfCfFlyYlYfNbBrlyuetanumamu4ulUihD6dg45Zw1ATdvwyJlM9VyMt1vz-0WJ-vkqsbp7NHk9Kj_TlmZss8srmpVDTuBR78nkfQFRlh855Vr7DzCYDV9la9WXyFJSjUimOqHy6ypDOCbgEsDqrPDyvQw1HEhgF4Ej4rbJj6D_DiiUeLeizhLQbbmkhpFUhsdhrlNw0RdgMz3wlsLR1Rbcg9tpag7qKLXG0lcRKtf4G1LsvRleHHZKIXAobc1NDJcbf-UJyYjkr8"
+                />
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">
+                Michael Chen
+              </h3>
+              <p
+                class="text-primary dark:text-secondary font-semibold text-sm mb-2"
+              >
+                Visa Processing Officer
+              </p>
+              <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">
+                Australia & NZ Expert
+              </p>
+              <a
+                class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/5 text-primary hover:bg-primary hover:text-white transition-colors"
+                href="#"
+                aria-label="LinkedIn Profile"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+            <div
+              class="bg-white dark:bg-slate-800 p-8 rounded-3xl border-2 border-primary/5 hover:border-primary/20 shadow-sm hover:shadow-xl transition-all text-center group"
+            >
+              <div class="relative w-32 h-32 mx-auto mb-6">
+                <img
+                  alt="Expert Counselor"
+                  class="w-full h-full object-cover rounded-full ring-4 ring-primary/10 group-hover:ring-primary/30 transition-all"
+                  loading="lazy"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuABKuEIuf24T82ydNXMimpgw3bIhxc0Qt4K7h9p38uH9mVRKIhIrNVj7Ah_WstMv4iywZEayg3-XZjtifycOOSwbZW1wH9qfvwr_2rxlOvx9oNUpgD_afQRXLE5G9fPujvdEIjBAx4ZU9B0pezINjyfhAkOWFWblhb2yhikjH78ArOX6-vZNeOD_CI0SFFpKjXsyMNTn9VCW_wlkUrEdStnnLHe67fEddtztUCaEVgNfOxkma_s2KIyOMUaOeF8T1dHlCr1AvXwiKmA"
+                />
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">
+                Priya Verma
+              </h3>
+              <p
+                class="text-primary dark:text-secondary font-semibold text-sm mb-2"
+              >
+                Career Mentor
+              </p>
+              <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">
+                Scholarship Consultant
+              </p>
+              <a
+                class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/5 text-primary hover:bg-primary hover:text-white transition-colors"
+                href="#"
+                aria-label="LinkedIn Profile"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-20 bg-primary relative overflow-hidden reveal">
+        <div class="absolute inset-0 opacity-10">
+          <div
+            class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full -translate-x-1/2 -translate-y-1/2 blur-3xl"
+          ></div>
+          <div
+            class="absolute bottom-0 right-0 w-96 h-96 bg-secondary rounded-full translate-x-1/2 translate-y-1/2 blur-3xl"
+          ></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+          <div
+            class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center reveal-stagger"
+          >
+            <div class="space-y-4">
+              <div class="flex justify-center">
+                <span class="material-symbols-outlined text-secondary text-5xl"
+                  >groups</span
+                >
+              </div>
+              <div>
+                <div
+                  class="text-4xl md:text-5xl font-black text-secondary mb-2"
+                >
+                  10,000+
+                </div>
+                <p
+                  class="text-white text-sm md:text-base font-semibold uppercase tracking-wider"
+                >
+                  Students Guided
+                </p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div class="flex justify-center">
+                <span class="material-symbols-outlined text-white text-5xl"
+                  >task_alt</span
+                >
+              </div>
+              <div>
+                <div
+                  class="text-4xl md:text-5xl font-black text-secondary mb-2"
+                >
+                  95%
+                </div>
+                <p
+                  class="text-white text-sm md:text-base font-semibold uppercase tracking-wider"
+                >
+                  Visa Success Rate
+                </p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div class="flex justify-center">
+                <span class="material-symbols-outlined text-secondary text-5xl"
+                  >account_balance</span
+                >
+              </div>
+              <div>
+                <div
+                  class="text-4xl md:text-5xl font-black text-secondary mb-2"
+                >
+                  500+
+                </div>
+                <p
+                  class="text-white text-sm md:text-base font-semibold uppercase tracking-wider"
+                >
+                  Partner Universities
+                </p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div class="flex justify-center">
+                <span class="material-symbols-outlined text-white text-5xl"
+                  >history_edu</span
+                >
+              </div>
+              <div>
+                <div
+                  class="text-4xl md:text-5xl font-black text-secondary mb-2"
+                >
+                  15+
+                </div>
+                <p
+                  class="text-white text-sm md:text-base font-semibold uppercase tracking-wider"
+                >
+                  Years of Excellence
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-24 bg-slate-50 dark:bg-slate-900/30 reveal"
+        id="services"
+      >
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="text-center max-w-3xl mx-auto mb-16 reveal-stagger">
+            <h2 class="text-4xl font-extrabold mb-6 reveal-header">
+              Our Expert Services for Your Journey
+            </h2>
+            <p class="text-slate-600 dark:text-slate-400">
+              From the first thought of studying abroad to landing in your dream
+              country, we are with you at every step.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-3 gap-8">
+            <div
+              class="bg-white dark:bg-slate-800 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700 group"
+            >
+              <div
+                class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform"
+              >
+                <span class="material-icons text-white text-3xl"
+                  >psychology</span
+                >
+              </div>
+              <h3 class="text-2xl font-bold mb-4">Personalized Counseling</h3>
+              <p class="text-slate-500 dark:text-slate-400 mb-6">
+                Expert guidance to help you choose the best academic career path
+                and destination.
+              </p>
+              <a
+                class="text-primary dark:text-secondary font-bold inline-flex items-center gap-2 hover:gap-3 transition-all"
+                href="#"
+              >
+                Learn More
+                <span class="material-icons text-sm">arrow_forward</span>
+              </a>
+            </div>
+            <div
+              class="bg-white dark:bg-slate-800 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700 group"
+            >
+              <div
+                class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform"
+              >
+                <span class="material-icons text-white text-3xl"
+                  >edit_note</span
+                >
+              </div>
+              <h3 class="text-2xl font-bold mb-4">Test Preparation</h3>
+              <p class="text-slate-500 dark:text-slate-400 mb-6">
+                Comprehensive coaching for IELTS, TOEFL, GRE, and GMAT by
+                certified trainers.
+              </p>
+              <a
+                class="text-primary dark:text-secondary font-bold inline-flex items-center gap-2 hover:gap-3 transition-all"
+                href="#"
+              >
+                Learn More
+                <span class="material-icons text-sm">arrow_forward</span>
+              </a>
+            </div>
+            <div
+              class="bg-white dark:bg-slate-800 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700 group"
+            >
+              <div
+                class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform"
+              >
+                <span class="material-icons text-white text-3xl"
+                  >assignment_turned_in</span
+                >
+              </div>
+              <h3 class="text-2xl font-bold mb-4">Visa Assistance</h3>
+              <p class="text-slate-500 dark:text-slate-400 mb-6">
+                End-to-end documentation support and mock interviews for a
+                smooth visa process.
+              </p>
+              <a
+                class="text-primary dark:text-secondary font-bold inline-flex items-center gap-2 hover:gap-3 transition-all"
+                href="#"
+              >
+                Learn More
+                <span class="material-icons text-sm">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-24 bg-primary text-white overflow-hidden relative reveal"
+      >
+        <div
+          class="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full -mr-48 -mt-48 blur-3xl"
+        ></div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+          <h2 class="text-4xl font-extrabold text-center mb-20 reveal-header">
+            How We Make It Easy For You
+          </h2>
+          <div class="grid md:grid-cols-4 gap-8 reveal-stagger">
+            <div class="text-center relative">
+              <div
+                class="w-20 h-20 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg shadow-black/20"
+              >
+                <span class="material-icons text-slate-900 text-3xl">chat</span>
+              </div>
+              <h4 class="text-xl font-bold mb-2">01. Consultation</h4>
+              <p class="text-slate-300">
+                Initial assessment of your profile and goals.
+              </p>
+            </div>
+            <div class="text-center">
+              <div
+                class="w-20 h-20 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg shadow-black/20"
+              >
+                <span class="material-icons text-slate-900 text-3xl"
+                  >account_balance</span
+                >
+              </div>
+              <h4 class="text-xl font-bold mb-2">02. Uni Selection</h4>
+              <p class="text-slate-300">
+                Choosing the right university and course.
+              </p>
+            </div>
+            <div class="text-center">
+              <div
+                class="w-20 h-20 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg shadow-black/20"
+              >
+                <span class="material-icons text-slate-900 text-3xl"
+                  >description</span
+                >
+              </div>
+              <h4 class="text-xl font-bold mb-2">03. Application</h4>
+              <p class="text-slate-300">Fast-track admission processing.</p>
+            </div>
+            <div class="text-center">
+              <div
+                class="w-20 h-20 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg shadow-black/20"
+              >
+                <span class="material-icons text-slate-900 text-3xl"
+                  >flight_takeoff</span
+                >
+              </div>
+              <h4 class="text-xl font-bold mb-2">04. Visa & Flight</h4>
+              <p class="text-slate-300">
+                Documentation and pre-departure brief.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-24 bg-white dark:bg-background-dark overflow-hidden reveal"
+        id="consultation"
+      >
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="flex flex-col lg:flex-row gap-12 items-stretch">
+            <div class="lg:w-5/12 flex flex-col gap-8">
+              <div class="relative h-full min-h-[400px]">
+                <img
+                  alt="Friendly Education Consultant"
+                  class="w-full h-full object-cover rounded-3xl shadow-2xl"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuABKuEIuf24T82ydNXMimpgw3bIhxc0Qt4K7h9p38uH9mVRKIhIrNVj7Ah_WstMv4iywZEayg3-XZjtifycOOSwbZW1wH9qfvwr_2rxlOvx9oNUpgD_afQRXLE5G9fPujvdEIjBAx4ZU9B0pezINjyfhAkOWFWblhb2yhikjH78ArOX6-vZNeOD_CI0SFFpKjXsyMNTn9VCW_wlkUrEdStnnLHe67fEddtztUCaEVgNfOxkma_s2KIyOMUaOeF8T1dHlCr1AvXwiKmA"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-3xl"
+                ></div>
+                <div class="absolute bottom-8 left-8 right-8 text-white">
+                  <h3 class="text-2xl font-bold mb-2">
+                    Your Success Starts Here
+                  </h3>
+                  <p class="opacity-90">
+                    Our expert counselors are ready to guide you through every
+                    step of your international journey.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="bg-slate-50 dark:bg-slate-900/50 p-8 rounded-3xl border border-slate-100 dark:border-slate-800"
+              >
+                <h4 class="text-xl font-bold mb-6 flex items-center gap-2">
+                  <span
+                    class="material-symbols-outlined text-primary dark:text-secondary"
+                    >verified</span
+                  >
+                  Why Choose Us?
+                </h4>
+                <ul class="space-y-4">
+                  <li class="flex items-center gap-3">
+                    <div
+                      class="w-8 h-8 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center shrink-0"
+                    >
+                      <span
+                        class="material-icons text-green-600 dark:text-green-400 text-sm"
+                        >check</span
+                      >
+                    </div>
+                    <span
+                      class="font-semibold text-slate-700 dark:text-slate-300"
+                      >100% Success Rate</span
+                    >
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <div
+                      class="w-8 h-8 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center shrink-0"
+                    >
+                      <span
+                        class="material-icons text-green-600 dark:text-green-400 text-sm"
+                        >check</span
+                      >
+                    </div>
+                    <span
+                      class="font-semibold text-slate-700 dark:text-slate-300"
+                      >Expert Counselors</span
+                    >
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <div
+                      class="w-8 h-8 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center shrink-0"
+                    >
+                      <span
+                        class="material-icons text-green-600 dark:text-green-400 text-sm"
+                        >check</span
+                      >
+                    </div>
+                    <span
+                      class="font-semibold text-slate-700 dark:text-slate-300"
+                      >Direct University Partnerships</span
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="lg:w-7/12">
+              <div
+                class="glass-card rounded-[2.5rem] p-8 md:p-12 shadow-2xl relative h-full"
+              >
+                <div class="relative z-10">
+                  <div class="mb-10 reveal-stagger">
+                    <h2
+                      class="text-3xl md:text-4xl font-extrabold text-white mb-4 reveal-header"
+                    >
+                      Free Consultation
+                    </h2>
+                    <p class="text-slate-300">
+                      Fill out the form below and we'll get back to you within
+                      24 hours.
+                    </p>
+                  </div>
+                  <form action="#" class="space-y-6" method="POST">
+                    <div class="grid md:grid-cols-2 gap-6">
+                      <div class="space-y-2 form-input transition-all">
+                        <label
+                          class="text-sm font-semibold text-slate-200 dark:text-slate-400 ml-1"
+                          >Full Name</label
+                        >
+                        <input
+                          class="w-full bg-white/5 border border-white/20 rounded-xl px-5 py-4 text-white placeholder:text-white/40 focus:ring-2 focus:ring-secondary focus:border-transparent transition-all outline-none"
+                          placeholder="John Doe"
+                          type="text"
+                          aria-required="true"
+                        />
+                      </div>
+                      <div class="space-y-2 form-input transition-all">
+                        <label
+                          class="text-sm font-semibold text-slate-200 dark:text-slate-400 ml-1"
+                          >Email Address</label
+                        >
+                        <input
+                          class="w-full bg-white/5 border border-white/20 rounded-xl px-5 py-4 text-white placeholder:text-white/40 focus:ring-2 focus:ring-secondary focus:border-transparent transition-all outline-none"
+                          placeholder="john@example.com"
+                          type="email"
+                          aria-required="true"
+                        />
+                      </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                      <div class="space-y-2">
+                        <label class="text-sm font-semibold text-slate-200 ml-1"
+                          >Phone Number</label
+                        >
+                        <input
+                          class="w-full bg-white/5 border border-white/20 rounded-xl px-5 py-4 text-white placeholder:text-white/40 focus:ring-2 focus:ring-secondary focus:border-transparent transition-all outline-none"
+                          placeholder="+1 (234) 567-890"
+                          type="tel"
+                        />
+                      </div>
+                      <div class="space-y-2">
+                        <label class="text-sm font-semibold text-slate-200 ml-1"
+                          >Interested Course</label
+                        >
+                        <select
+                          class="w-full bg-white/5 border border-white/20 rounded-xl px-5 py-4 text-white focus:ring-2 focus:ring-secondary focus:border-transparent transition-all outline-none appearance-none [&>option]:bg-slate-900"
+                        >
+                          <option disabled="" selected="" value="">
+                            Select a course
+                          </option>
+                          <option value="btech">B.Tech / Undergraduate</option>
+                          <option value="ms">MS / Masters</option>
+                          <option value="pg">Post Graduate Diploma</option>
+                          <option value="other">Other Programs</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="space-y-2">
+                      <label class="text-sm font-semibold text-slate-200 ml-1"
+                        >Message</label
+                      >
+                      <textarea
+                        class="w-full bg-white/5 border border-white/20 rounded-xl px-5 py-4 text-white placeholder:text-white/40 focus:ring-2 focus:ring-secondary focus:border-transparent transition-all outline-none"
+                        placeholder="How can we help you today?"
+                        rows="4"
+                      ></textarea>
+                    </div>
+                    <button
+                      class="w-full bg-secondary text-slate-900 font-bold text-lg py-5 rounded-2xl shadow-xl hover:scale-[1.02] active:scale-95 transition-all mt-4"
+                      type="submit"
+                    >
+                      Book My Free Consultation
+                    </button>
+                  </form>
+                </div>
+                <div
+                  class="absolute -bottom-10 -right-10 w-40 h-40 bg-white/5 rounded-full blur-3xl"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-24 bg-white dark:bg-background-dark overflow-hidden reveal"
+      >
+        <div class="max-w-7xl mx-auto px-6">
+          <div
+            class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8"
+          >
+            <div class="max-w-xl">
+              <p
+                class="text-primary dark:text-secondary font-bold uppercase tracking-widest text-sm mb-4"
+              >
+                Success Stories
+              </p>
+              <h2 class="text-4xl font-extrabold reveal-header">
+                What Students Say About Us
+              </h2>
+            </div>
+            <div class="flex gap-4">
+              <button
+                class="w-12 h-12 rounded-full border border-slate-200 dark:border-slate-700 flex items-center justify-center hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                aria-label="Previous Testimonial"
+              >
+                <span class="material-icons">west</span>
+              </button>
+              <button
+                class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center shadow-lg hover:shadow-primary/30 transition-shadow"
+                aria-label="Next Testimonial"
+              >
+                <span class="material-icons">east</span>
+              </button>
+            </div>
+          </div>
+          <div class="grid md:grid-cols-3 gap-8 reveal-stagger">
+            <div class="glass-card p-8 rounded-3xl relative">
+              <div class="flex gap-1 text-secondary mb-6">
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+              </div>
+              <p class="text-slate-600 dark:text-slate-300 italic mb-8">
+                "Thanks to Mentor Academy, I smoothly secured admission to the
+                University of Salford, UK. Their guidance throughout the process
+                was incredible."
+              </p>
+              <div class="flex items-center gap-4">
+                <img
+                  alt="Student Portrait"
+                  class="w-14 h-14 rounded-full object-cover ring-2 ring-primary"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxhyPCisbpjLWZNlpqK5Mp8HqrYDPZPDesXzd5la4AhhmFt0Bv-oqDVluWatBh9LlpMjRJIMfXFlm9yVlf3C7zTLVB80nkWZPYlxFBfq5BVk_zPmRN4ki__tBnBOiy3w4syuEYjP4Zwjt2Acr4FXoi8UJKlQI51kPE5n5CLskf6wm9Dbu701EkWVCXaaTY7TLe2-R31jCue84fnWa55-RUyY-OesetSrWhUKxF-IqJX3DGvcJWFqOHT1-WxbQWDe65TU_R_AoKA65x"
+                />
+                <div>
+                  <h5 class="font-bold">Nitesh Kumar</h5>
+                  <p class="text-xs text-slate-500 uppercase tracking-wider">
+                    University of Salford, UK
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="glass-card p-8 rounded-3xl relative">
+              <div class="flex gap-1 text-secondary mb-6">
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+              </div>
+              <p class="text-slate-600 dark:text-slate-300 italic mb-8">
+                "They made my dream of studying at DePaul University, USA, a
+                reality. The test prep was particularly helpful for my TOEFL
+                scores."
+              </p>
+              <div class="flex items-center gap-4">
+                <img
+                  alt="Student Portrait"
+                  class="w-14 h-14 rounded-full object-cover ring-2 ring-primary"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuC51Mm6nb7gahuJA9DGY3wFrprUQ8NcgUmcETv0EzF8uY8SAO-eBy2gAyGh-ASkHvvO4Cyivp895LKa1jlsHS-PtBpVAIqZuh4V-qFw615YjoJ-E5j3NwF6vGaKsY-a4n_wrghHay3mEQV7tCZOKYHV6m0xDJCprSQSZqtEkAmaTF3f_284Q3kvef9ZhdxuDD2hP5BmrSgOM92F8_scF5n90VCEHlLpIAhdagkeL7wEYMO2mIZDBt6KESJWNELPezahKZjj_Ka7CiPF"
+                />
+                <div>
+                  <h5 class="font-bold">Sreya Madhuvath</h5>
+                  <p class="text-xs text-slate-500 uppercase tracking-wider">
+                    DePaul University, USA
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="glass-card p-8 rounded-3xl relative">
+              <div class="flex gap-1 text-secondary mb-6">
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+              </div>
+              <p class="text-slate-600 dark:text-slate-300 italic mb-8">
+                "The visa process was so simple with their mock interview
+                sessions. I highly recommend them to any aspiring international
+                student."
+              </p>
+              <div class="flex items-center gap-4">
+                <img
+                  alt="Student Portrait"
+                  class="w-14 h-14 rounded-full object-cover ring-2 ring-primary"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsfCfFlyYlYfNbBrlyuetanumamu4ulUihD6dg45Zw1ATdvwyJlM9VyMt1vz-0WJ-vkqsbp7NHk9Kj_TlmZss8srmpVDTuBR78nkfQFRlh855Vr7DzCYDV9la9WXyFJSjUimOqHy6ypDOCbgEsDqrPDyvQw1HEhgF4Ej4rbJj6D_DiiUeLeizhLQbbmkhpFUhsdhrlNw0RdgMz3wlsLR1Rbcg9tpag7qKLXG0lcRKtf4G1LsvRleHHZKIXAobc1NDJcbf-UJyYjkr8"
+                />
+                <div>
+                  <h5 class="font-bold">Praveen Reddy</h5>
+                  <p class="text-xs text-slate-500 uppercase tracking-wider">
+                    Oxford University, UK
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-24 bg-secondary reveal" id="scholarships">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+          <div class="max-w-3xl mx-auto mb-16 reveal-stagger">
+            <h2
+              class="text-4xl md:text-5xl font-extrabold text-primary leading-tight mb-4 reveal-header"
+            >
+              Unlock Your Future with Exclusive Scholarships
+            </h2>
+            <p class="text-primary font-bold text-lg opacity-90">
+              Over $1M in scholarships has been secured for our students across
+              the globe.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-3 gap-8">
+            <div
+              class="bg-white p-8 rounded-[2rem] shadow-xl hover:-translate-y-2 transition-transform border border-white/50"
+            >
+              <div
+                class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6"
+              >
+                <span
+                  class="material-symbols-outlined text-primary text-4xl font-bold"
+                  >military_tech</span
+                >
+              </div>
+              <h3 class="text-2xl font-bold text-slate-900 mb-4">
+                Merit-Based
+              </h3>
+              <p class="text-slate-600 mb-8">
+                Available for students with outstanding academic records and
+                standardized test scores.
+              </p>
+              <button
+                class="w-full bg-primary text-white font-bold py-4 rounded-xl hover:bg-blue-900 transition-colors shadow-lg shadow-primary/20"
+              >
+                Check Eligibility
+              </button>
+            </div>
+            <div
+              class="bg-white p-8 rounded-[2rem] shadow-xl hover:-translate-y-2 transition-transform border border-white/50"
+            >
+              <div
+                class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6"
+              >
+                <span
+                  class="material-symbols-outlined text-primary text-4xl font-bold"
+                  >public</span
+                >
+              </div>
+              <h3 class="text-2xl font-bold text-slate-900 mb-4">
+                Country-Specific
+              </h3>
+              <p class="text-slate-600 mb-8">
+                Exclusive grants offered by governments and institutions to
+                students from specific regions.
+              </p>
+              <button
+                class="w-full bg-primary text-white font-bold py-4 rounded-xl hover:bg-blue-900 transition-colors shadow-lg shadow-primary/20"
+              >
+                Check Eligibility
+              </button>
+            </div>
+            <div
+              class="bg-white p-8 rounded-[2rem] shadow-xl hover:-translate-y-2 transition-transform border border-white/50"
+            >
+              <div
+                class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6"
+              >
+                <span
+                  class="material-symbols-outlined text-primary text-4xl font-bold"
+                  >handshake</span
+                >
+              </div>
+              <h3 class="text-2xl font-bold text-slate-900 mb-4">
+                Partner University Grants
+              </h3>
+              <p class="text-slate-600 mb-8">
+                Special fee waivers and financial aids exclusive to Mentor
+                Academy partner universities.
+              </p>
+              <button
+                class="w-full bg-primary text-white font-bold py-4 rounded-xl hover:bg-blue-900 transition-colors shadow-lg shadow-primary/20"
+              >
+                Check Eligibility
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-24 bg-slate-100 dark:bg-slate-900/40 reveal"
+        id="blogs"
+      >
+        <div class="max-w-7xl mx-auto px-6">
+          <div
+            class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8 text-center md:text-left"
+          >
+            <div class="max-w-xl reveal-stagger">
+              <p
+                class="text-primary dark:text-secondary font-bold uppercase tracking-widest text-sm mb-4"
+              >
+                Latest Updates
+              </p>
+              <h2
+                class="text-4xl font-extrabold text-slate-900 dark:text-white reveal-header"
+              >
+                Latest News & Blogs
+              </h2>
+            </div>
+            <div class="hidden md:block">
+              <button
+                class="bg-primary text-white px-8 py-3 rounded-xl font-bold hover:shadow-lg transition-all"
+              >
+                View All Posts
+              </button>
+            </div>
+          </div>
+          <div class="grid md:grid-cols-3 gap-10">
+            <div
+              class="bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all group flex flex-col"
+            >
+              <div class="relative overflow-hidden h-64">
+                <img
+                  alt="UK University Campus"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  loading="lazy"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoB0Z2JYRC7mbA1mPlrnlsYkU70Y1IngM-k3Ee7nE6fTPxfvkGW_8FPsQfOAG6YkDqddPmiW6Txl6zP7DrpFr-mC8L3663OxRV4KTbwFUy7YgFemc0YeTvunSDEK-NcFxeJaTbMzoujHK12lekSM1j7GDh_uHNQiZ9RRRMT6E8tQ4yqXYkT-niAJikDrX0-0hUXHu558Pb237m1aUFQydtYn1Q4UKEv8IwDtBOht89QtBzihub7ktfRdhZBxfooNR74stV1fB79_cg"
+                />
+                <div class="absolute top-4 left-4">
+                  <span
+                    class="bg-secondary text-slate-900 text-xs font-bold px-3 py-1.5 rounded-lg uppercase tracking-wider"
+                    >Study Abroad</span
+                  >
+                </div>
+              </div>
+              <div class="p-8 flex flex-col flex-grow">
+                <h3
+                  class="text-xl font-bold text-slate-900 dark:text-white mb-4 line-clamp-2"
+                >
+                  Top 10 Universities in the UK for 2025
+                </h3>
+                <p class="text-slate-500 dark:text-slate-400 mb-6 line-clamp-2">
+                  Planning your studies in the United Kingdom? Discover the
+                  leading institutions that offer world-class education and
+                  research opportunities.
+                </p>
+                <div class="mt-auto">
+                  <a
+                    class="text-primary dark:text-secondary font-extrabold flex items-center gap-2 group/link"
+                    href="#"
+                  >
+                    Read More
+                    <span
+                      class="material-icons text-lg group-hover/link:translate-x-1 transition-transform"
+                      >arrow_forward</span
+                    >
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all group flex flex-col"
+            >
+              <div class="relative overflow-hidden h-64">
+                <img
+                  alt="Student checking scholarships"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  loading="lazy"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxqTl7pQws3T-_G1Xq1nre7tzMcIXp-dXFJ_3Mp5duDn0Cq30i4pSNgKbFnDmiqTHsyJcHj6iqkngEM7uOuHy2v6qavJIoQRhY1-vx6qdThFOtlxz6UcpZ5RXQXv6_avQ2CGOHCk6dWU3xyXFO44TJPmEDbYVMpl-kh5N_e8Ls5qLiXt5O1M60fzGKXfFHxuezzbouqBydCyoHixo7dcoCEtzU4DwmYx71EwuBcUBsd7lZNGfE8c08hxr74ZSANfNR5V_Uruw_0peR"
+                />
+                <div class="absolute top-4 left-4">
+                  <span
+                    class="bg-secondary text-slate-900 text-xs font-bold px-3 py-1.5 rounded-lg uppercase tracking-wider"
+                    >Scholarships</span
+                  >
+                </div>
+              </div>
+              <div class="p-8 flex flex-col flex-grow">
+                <h3
+                  class="text-xl font-bold text-slate-900 dark:text-white mb-4 line-clamp-2"
+                >
+                  How to Secure a Fully Funded Scholarship
+                </h3>
+                <p class="text-slate-500 dark:text-slate-400 mb-6 line-clamp-2">
+                  Unlock the secrets to winning prestigious scholarships and
+                  financing your international education without any debt.
+                </p>
+                <div class="mt-auto">
+                  <a
+                    class="text-primary dark:text-secondary font-extrabold flex items-center gap-2 group/link"
+                    href="#"
+                  >
+                    Read More
+                    <span
+                      class="material-icons text-lg group-hover/link:translate-x-1 transition-transform"
+                      >arrow_forward</span
+                    >
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all group flex flex-col"
+            >
+              <div class="relative overflow-hidden h-64">
+                <img
+                  alt="Students enjoying life abroad"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  loading="lazy"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzBRi81-slzov-8RCK2JHhuNVHRNJvi09yYTHEfRlWiR6Ho2ict0SGnRt9wRf8LZVeWA1yIfJeiCjAXhQ0i4yjHEDUCmZaB7y0y_aSKdY4w8nt4veIynnpNBKJ84jQCDe7K3LjPDCcSEa7vjx1PGUzcxsuKtqZTx3cw71Ow_La3LpZplA3abYwiQ0dAo1pzTjXlkJqn3b2_tjFArcO6s6BLjeREfokD97_VS3wVFcq-jIZIBHeCeICVJ3pHe1GUCOHAZfSl9-7prl-"
+                />
+                <div class="absolute top-4 left-4">
+                  <span
+                    class="bg-secondary text-slate-900 text-xs font-bold px-3 py-1.5 rounded-lg uppercase tracking-wider"
+                    >Student Life</span
+                  >
+                </div>
+              </div>
+              <div class="p-8 flex flex-col flex-grow">
+                <h3
+                  class="text-xl font-bold text-slate-900 dark:text-white mb-4 line-clamp-2"
+                >
+                  Adapting to Student Life in Australia
+                </h3>
+                <p class="text-slate-500 dark:text-slate-400 mb-6 line-clamp-2">
+                  A comprehensive guide for international students on navigating
+                  culture, housing, and social life down under.
+                </p>
+                <div class="mt-auto">
+                  <a
+                    class="text-primary dark:text-secondary font-extrabold flex items-center gap-2 group/link"
+                    href="#"
+                  >
+                    Read More
+                    <span
+                      class="material-icons text-lg group-hover/link:translate-x-1 transition-transform"
+                      >arrow_forward</span
+                    >
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-24 bg-white dark:bg-background-dark overflow-hidden reveal"
+        id="faq"
+      >
+        <div class="max-w-4xl mx-auto px-6">
+          <h2
+            class="text-4xl md:text-5xl font-extrabold text-center mb-16 text-slate-900 dark:text-white reveal-header"
+          >
+            Frequently Asked Questions
+          </h2>
+          <div class="space-y-4">
+            <div
+              class="overflow-hidden rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800"
+            >
+              <input class="hidden faq-state" id="faq-1" type="checkbox" />
+              <label
+                class="faq-header flex items-center justify-between p-6 bg-primary cursor-pointer transition-colors hover:bg-blue-900"
+                for="faq-1"
+              >
+                <span class="text-xl font-bold text-white"
+                  >How do I start my application?</span
+                >
+                <span
+                  class="plus-icon material-icons text-secondary transition-transform duration-300"
+                  >add</span
+                >
+              </label>
+              <div
+                class="faq-content max-h-0 px-8 bg-white dark:bg-slate-800 transition-all duration-300 ease-in-out"
+              >
+                <p class="text-slate-700 dark:text-slate-300 py-2">
+                  You can start by booking a free consultation through our
+                  website. Our counselors will then review your profile,
+                  academic background, and goals to provide a personalized
+                  roadmap for your application process.
+                </p>
+              </div>
+            </div>
+            <div
+              class="overflow-hidden rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800"
+            >
+              <input class="hidden faq-state" id="faq-2" type="checkbox" />
+              <label
+                class="faq-header flex items-center justify-between p-6 bg-primary cursor-pointer transition-colors hover:bg-blue-900"
+                for="faq-2"
+              >
+                <span class="text-xl font-bold text-white"
+                  >What services does Mentor Academy provide?</span
+                >
+                <span
+                  class="plus-icon material-icons text-secondary transition-transform duration-300"
+                  >add</span
+                >
+              </label>
+              <div
+                class="faq-content max-h-0 px-8 bg-white dark:bg-slate-800 transition-all duration-300 ease-in-out"
+              >
+                <p class="text-slate-700 dark:text-slate-300 py-2">
+                  We provide end-to-end support including personalized career
+                  counseling, university and course selection, test preparation
+                  (IELTS, TOEFL, GRE, GMAT), documentation assistance, and
+                  comprehensive visa guidance.
+                </p>
+              </div>
+            </div>
+            <div
+              class="overflow-hidden rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800"
+            >
+              <input class="hidden faq-state" id="faq-3" type="checkbox" />
+              <label
+                class="faq-header flex items-center justify-between p-6 bg-primary cursor-pointer transition-colors hover:bg-blue-900"
+                for="faq-3"
+              >
+                <span class="text-xl font-bold text-white"
+                  >Which countries do you specialize in?</span
+                >
+                <span
+                  class="plus-icon material-icons text-secondary transition-transform duration-300"
+                  >add</span
+                >
+              </label>
+              <div
+                class="faq-content max-h-0 px-8 bg-white dark:bg-slate-800 transition-all duration-300 ease-in-out"
+              >
+                <p class="text-slate-700 dark:text-slate-300 py-2">
+                  We specialize in major global education hubs including the
+                  USA, UK, Canada, Australia, Germany, and several other
+                  European destinations. Our partnerships span across hundreds
+                  of top-tier universities worldwide.
+                </p>
+              </div>
+            </div>
+            <div
+              class="overflow-hidden rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800"
+            >
+              <input class="hidden faq-state" id="faq-4" type="checkbox" />
+              <label
+                class="faq-header flex items-center justify-between p-6 bg-primary cursor-pointer transition-colors hover:bg-blue-900"
+                for="faq-4"
+              >
+                <span class="text-xl font-bold text-white"
+                  >Is the initial consultation free?</span
+                >
+                <span
+                  class="plus-icon material-icons text-secondary transition-transform duration-300"
+                  >add</span
+                >
+              </label>
+              <div
+                class="faq-content max-h-0 px-8 bg-white dark:bg-slate-800 transition-all duration-300 ease-in-out"
+              >
+                <p class="text-slate-700 dark:text-slate-300 py-2">
+                  Yes! At Mentor Academy, we believe in accessible guidance.
+                  Your first detailed assessment and consultation with our
+                  expert counselors are completely free of charge.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-24 reveal">
+        <div class="max-w-7xl mx-auto px-6">
+          <div
+            class="bg-secondary rounded-[3rem] p-12 md:p-20 text-slate-900 flex flex-col md:flex-row items-center justify-between gap-12 relative overflow-hidden shadow-2xl reveal-stagger"
+          >
+            <div
+              class="absolute top-0 right-0 w-64 h-64 bg-white/20 rounded-full -mr-32 -mt-32"
+            ></div>
+            <div class="max-w-2xl relative z-10">
+              <h2 class="text-4xl md:text-5xl font-extrabold mb-6">
+                Ready to Take Off to Your Dream Country?
+              </h2>
+              <p class="text-xl font-medium opacity-80">
+                Join our next counseling session and start your application
+                process today.
+              </p>
+            </div>
+            <div class="relative z-10">
+              <button
+                class="bg-slate-900 text-white px-10 py-5 rounded-2xl font-bold text-xl hover:scale-105 transition-transform shadow-xl"
+              >
+                Get Started Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="main-footer" id="contact">
+      <div class="footer-bg-animation"></div>
+      <div class="footer-glass-overlay"></div>
+
+      <div class="footer-top-strip"></div>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="#" class="footer-logo-container">
+              <img
+                src="assets/mentor-logo.jpeg"
+                alt="Logo"
+                class="footer-logo-img"
+              />
+              <div class="footer-logo-text">
+                <span class="footer-main-text">MENTOR</span>
+                <span class="footer-sub-text">ACADEMY</span>
+              </div>
+            </a>
+            <p>
+              Empowering students to achieve their global education dreams. With
+              over 12 years of experience, we connect you to the best
+              universities worldwide.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="f-social-icon"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" class="f-social-icon"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="f-social-icon"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+              <a href="#" class="f-social-icon"
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="home.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="blogs.html">Blogs</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-heading">Countries</h4>
+            <ul class="footer-links">
+              <li><a href="malaysia.html">Study in Malaysia</a></li>
+              <li><a href="singapore.html">Study in Singapore</a></li>
+              <li><a href="UK.html">Study in UK</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-heading">Get in Touch</h4>
+            <ul class="contact-list">
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Madhapur, 100 ft road, Hyderabad, Telangana, 500081</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 98765 43210</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <span>info@mentoracademy.edu</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          © 2026 Mentor Academy Consultancy Services. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+    <div id="backToTop" title="Go to top">
+      <span class="material-icons">north</span>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script>
+      // Performance Optimized Listeners
+      let lastScrollY = 0;
+      let lastMouseX = 0;
+      let lastMouseY = 0;
+      let ticking = false;
+
+      const scrollProgress = document.getElementById("scrollProgress");
+      const cursorGlow = document.getElementById("cursorGlow");
+      const backToTopBtn = document.getElementById("backToTop");
+
+      function updatePerformance() {
+        // Update Scroll Progress
+        let winScroll = lastScrollY;
+        let height =
+          document.documentElement.scrollHeight -
+          document.documentElement.clientHeight;
+        let scrolled = (winScroll / height) * 100;
+        scrollProgress.style.width = scrolled + "%";
+
+        // Update Back to Top visibility
+        if (lastScrollY > 500) {
+          backToTopBtn.classList.add("show");
+        } else {
+          backToTopBtn.classList.remove("show");
+        }
+
+        // Update Cursor Glow
+        cursorGlow.style.transform = `translate3d(calc(${lastMouseX}px - 50%), calc(${lastMouseY}px - 50%), 0)`;
+
+        ticking = false;
+      }
+
+      function requestTick() {
+        if (!ticking) {
+          requestAnimationFrame(updatePerformance);
+          ticking = true;
+        }
+      }
+
+      window.addEventListener(
+        "scroll",
+        () => {
+          lastScrollY = window.scrollY;
+          requestTick();
+        },
+        { passive: true }
+      );
+
+      document.addEventListener(
+        "mousemove",
+        (e) => {
+          lastMouseX = e.clientX;
+          lastMouseY = e.clientY;
+          requestTick();
+        },
+        { passive: true }
+      );
+
+      // Smooth scroll for internal links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute("href");
+          if (targetId === "#") return;
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            targetElement.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+
+      // Reveal on scroll animation
+      const revealCallback = (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target); // Only animate once
+          }
+        });
+      };
+
+      const revealObserver = new IntersectionObserver(revealCallback, {
+        threshold: 0.1,
+      });
+
+      document.querySelectorAll(".reveal").forEach((section) => {
+        revealObserver.observe(section);
+      });
+
+      // Back to Top Click
+      backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth",
+        });
+      });
+
+      // Info Card Glow Effect
+      document.querySelectorAll(".info-card").forEach((card) => {
+        card.addEventListener("mousemove", (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          card.style.setProperty("--mouse-x", `${x}px`);
+          card.style.setProperty("--mouse-y", `${y}px`);
+        });
+      });
+
+      // 3D Tilt Logic
+      const tiltCards = document.querySelectorAll(".tilt-card");
+      tiltCards.forEach((card) => {
+        card.addEventListener("mousemove", (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+          const rotateX = (centerY - y) / 10;
+          const rotateY = (x - centerX) / 10;
+
+          card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+        });
+
+        card.addEventListener("mouseleave", () => {
+          card.style.transform = `rotateX(0deg) rotateY(0deg)`;
+        });
+      });
+
+      // GSAP Initialization
+      gsap.registerPlugin(ScrollTrigger);
+
+      // Animate the About Section
+      gsap.from("#about .tilt-card", {
+        scrollTrigger: {
+          trigger: "#about",
+          start: "top 80%",
+        },
+        x: -100,
+        opacity: 0,
+        duration: 1.5,
+        ease: "power4.out",
+      });
+
+      gsap.from("#about .reveal-stagger > *", {
+        scrollTrigger: {
+          trigger: "#about",
+          start: "top 80%",
+        },
+        y: 50,
+        opacity: 0,
+        duration: 1,
+        stagger: 0.2,
+        ease: "back.out(1.7)",
+      });
+
+      // 1. Mobile Menu Logic (Updated from Reference)
+      const menuBtn = document.getElementById("menuBtn");
+      const closeBtn = document.getElementById("closeBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.add("active");
+      });
+      closeBtn.addEventListener("click", () => {
+        mobileMenu.classList.remove("active");
+      });
+
+      // 2. Mobile Dropdown Toggle (Updated from Reference)
+      const mDropdownTrigger = document.getElementById("mDropdownTrigger");
+      const mDropdownList = document.getElementById("mDropdownList");
+
+      if (mDropdownTrigger && mDropdownList) {
+        mDropdownTrigger.addEventListener("click", (e) => {
+          e.stopPropagation();
+          mDropdownList.classList.toggle("show");
+          mDropdownTrigger.classList.toggle("active");
+        });
+      }
+    </script>
+  </body>
+</html>
